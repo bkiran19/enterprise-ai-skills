@@ -138,13 +138,14 @@ Rates come from the definitions sheet in `forecast-top-down`.
 forecast-reconcile/SKILL.md (v1.1)
 ---
 name: forecast-reconcile
-description: >-
+description: 
   Compare top-down and bottom-up forecasts by segment. Checks the
   definitions sheet first, covers the gap with the product path before
   paid levers, walks the gap through lag, low-coverage rates, conversion,
   ACV mix and volume, and sizes only holdout-tested or buyer-quoted levers,
   each with a land-by date from the segment's close curve. Checks payback
   after levers. Use at planning and each quarterly re-forecast.
+  
 ---
 
 # Forecast Reconcile
