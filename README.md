@@ -1,2 +1,1 @@
-# enterprise-ai-skills-
-ai
+
